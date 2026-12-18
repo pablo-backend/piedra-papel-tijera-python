@@ -1,35 +1,31 @@
 # piedra-papel-tijera-python
-Juego Piedra, Papel o Tijera desarrollado en Python.
 
+Juego de piedra, papel o tijera contra la computadora, para la terminal, hecho en Python como parte de mi formación en programación.
 
-Piedra, Papel o Tijera en Python
+## Funcionalidades
 
-Desarrollo del juego Piedra, Papel o Tijera utilizando Python como parte del proceso de aprendizaje en programación.
+- Partidas contra la computadora, que elige al azar
+- Jugadas por número o por nombre
+- Marcador de partidas ganadas, perdidas y empatadas
+- Rondas seguidas hasta que decidas salir
+- Validación de las respuestas
 
-Objetivos del proyecto
+## Cómo ejecutar el proyecto
 
-Practicar estructuras condicionales
+Solo necesitas Python 3, sin instalar nada más. Abre una terminal en la carpeta del proyecto y ejecuta:
 
-Uso de entrada por teclado
+```bash
+python juego.py
+```
 
-Implementación de lógica de juego
+En algunos equipos con Windows puede ser necesario usar `py` en lugar de `python`.
 
-Funcionalidades previstas
+## Cómo ejecutar las pruebas
 
-Juego contra la computadora
+```bash
+python -m unittest
+```
 
-Sistema de puntuación
-
-Repetición de partidas
-
-Tecnologías utilizadas
-
-Python 3
-
-Estado del proyecto
-
-En desarrollo
-
-Autor
+## Autor
 
 Pablo Contreras
